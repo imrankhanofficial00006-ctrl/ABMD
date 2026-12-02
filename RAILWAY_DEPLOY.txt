@@ -1,0 +1,11 @@
+ABDUL MD — RAILWAY DEPLOYMENT GUIDE (UNIFIED WEB PAIRING)
+
+1. Abdul_MD folder ko apne GitHub repo (ARBOT) par push karein.
+2. Railway Service -> Settings -> Networking -> Generate Domain par click karein.
+3. Apni Railway website kholein:
+ - Koi PAIRING_NUMBER env variable set karne ki zaroorat nahi!
+ - Seedha Web Portal par apna WhatsApp number daalein (e.g. 923079908206) ya "Scan QR Code" tab chunein.
+ - Official random 8-digit WhatsApp Pairing Code milega.
+ - WhatsApp -> Linked Devices -> Link with phone number mein code daalein.
+4. Connect hote hi FULL Abdul MD Bot (7,100+ commands) foran respond karega!
+ - Baad mein koi aur user Web Portal se pair karega to uska WhatsApp bhi Full Bot ke taur par chalega aur 2-day referral track hoga.
